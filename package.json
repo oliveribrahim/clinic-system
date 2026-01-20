@@ -1,0 +1,12 @@
+{
+  "name": "appointment-system",
+  "version": "1.0.0",
+  "description": "Appointment Booking System with Tailwind CSS",
+  "scripts": {
+    "build": "tailwindcss -i ./input.css -o ./output.css --minify",
+    "watch": "tailwindcss -i ./input.css -o ./output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.1"
+  }
+}
